@@ -1,5 +1,5 @@
 #> all_mine:block_click/bulk/glass
-# マインオールのブロック特定(葉・ガラス)
+# マインオールのブロック特定(ガラス)
 
 #設定
 data modify storage all: pos_data.branch set value "glass"

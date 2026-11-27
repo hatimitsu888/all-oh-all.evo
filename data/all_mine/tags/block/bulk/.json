@@ -5,6 +5,7 @@
         "#all_mine:bulk/nether",
         "#all_mine:bulk/ore",
         "#all_mine:bulk/glass",
-        "#all_mine:bulk/glass_pane"
+        "#all_mine:bulk/glass_pane",
+        "#all_mine:bulk/nature"
     ]
 }

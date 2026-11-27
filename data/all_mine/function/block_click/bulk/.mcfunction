@@ -10,3 +10,4 @@ execute if block ~ ~ ~ #all_mine:bulk/nether run function all_mine:block_click/b
 execute if block ~ ~ ~ #all_mine:bulk/ore run function all_mine:block_click/bulk/ore
 execute if block ~ ~ ~ #all_mine:bulk/glass run function all_mine:block_click/bulk/glass
 execute if block ~ ~ ~ #all_mine:bulk/glass_pane run function all_mine:block_click/bulk/glass_pane
+execute if block ~ ~ ~ #all_mine:bulk/nature run function all_mine:block_click/bulk/nature
